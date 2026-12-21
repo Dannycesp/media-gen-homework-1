@@ -43,13 +43,13 @@ Run on a preemptible (spot) GPU when you can: it's cheaper and leaves more of yo
 
 What is the creative idea behind your asset? Why did you choose this topic? Two or three sentences.
 
-✅ **Our answer:** A Christmas card for each child, showing the gift from their own wishlist as the hero of the scene.
+✅ A Christmas card for each child, showing the gift from their own wishlist as the hero of the scene. I chose it because a card about the child's own wish feels personal, not generic. The same prompt pattern also grows to a whole class of children in Homework 3.
 
 ### Question 2
 
 Which model did you use?
 
-✅ **Our answer:** Sana (`Efficient-Large-Model/Sana_1600M_1024px_diffusers`)
+✅ Sana (`Efficient-Large-Model/Sana_1600M_1024px_diffusers`)
 
 ### Question 3
 
@@ -83,13 +83,13 @@ Which GPU did you run on?
 
 What was your median generation time per media asset, in seconds?
 
-✅ **Our answer:** 4.49 s
+✅ 4.49 s
 
 ### Question 7
 
 What is your projected cost per asset at N = 1000, in USD?
 
-✅ **Our answer:** $0.0027
+✅ $0.0027
 
 ## Learning in Public
 
